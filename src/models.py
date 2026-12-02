@@ -10,7 +10,7 @@ import torchvision.models as models
 class SimpleCNN(nn.Module):
     """Compact CNN used for controlled imbalance experiments.
 
-    The architecture is intentionally small so Phase 05/06 experiments can run
+    The architecture is intentionally small so Phase 06/07 experiments can run
     repeatedly on CPU/MPS while still learning meaningful leaf-disease features.
     """
 

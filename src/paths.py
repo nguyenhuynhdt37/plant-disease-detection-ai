@@ -6,7 +6,7 @@ from pathlib import Path
 
 
 def find_project_dir(start=None) -> Path:
-    """Find the project `plan` directory from common notebook/script locations."""
+    """Find the project directory from common notebook/script locations."""
 
     search_roots = []
     if start is not None:
@@ -22,7 +22,7 @@ def find_project_dir(start=None) -> Path:
             continue
         seen.add(root)
 
-        if root.name == "plan" and (root / "src").exists():
+        if (root / "src" / "paths.py").is_file() and (root / "notebooks").is_dir():
             return root
 
         plan_dir = root / "plan"
@@ -30,6 +30,6 @@ def find_project_dir(start=None) -> Path:
             return plan_dir
 
     raise FileNotFoundError(
-        "Không tìm thấy thư mục project plan chứa src/. "
-        "Hãy chạy notebook từ repo hoặc thư mục plan."
+        "Không tìm thấy thư mục dự án chứa src/ và notebooks/. "
+        "Hãy chạy notebook từ thư mục dự án hoặc notebook bên trong dự án."
     )
