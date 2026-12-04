@@ -1,0 +1,10 @@
+{
+  "model": "simplecnn",
+  "seed": 11,
+  "padding": "replicate",
+  "experiment": "training",
+  "converged_by_rule": false,
+  "train_images": 304,
+  "val_images": 152,
+  "image_size": 96
+}

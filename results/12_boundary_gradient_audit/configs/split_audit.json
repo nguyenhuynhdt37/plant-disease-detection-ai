@@ -1,0 +1,17 @@
+{
+  "split_seed": 2026,
+  "counts": {
+    "train": 43440,
+    "test": 5433,
+    "val": 5432
+  },
+  "classes": 38,
+  "leaf_map_sha256": "3b4b253683c6911744959a3870a92509b1faa1ee34e9f8585e21d0fe6337a25b",
+  "mapped_images": 40490,
+  "unmapped_images": 13815,
+  "upstream_leaf_groups": 7524,
+  "connected_groups": 20562,
+  "exact_content_duplicate_images_beyond_first": 21,
+  "audited_dhash_pairs_merged": 30,
+  "cross_split_connected_groups": 0
+}

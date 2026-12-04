@@ -1,0 +1,14 @@
+{
+  "run": "train_batch_seed11",
+  "seed": 11,
+  "device": "mps",
+  "epochs": 12,
+  "normalization": "batch",
+  "followup": false,
+  "near_convergence": false,
+  "last_relative_changes": [
+    0.07432021415204956,
+    0.0604250216271673
+  ],
+  "checkpoint_sha256": "2b8e4789f9077d63a155f647d25aeece7341f12dc20df039c05d3d429733e07e"
+}

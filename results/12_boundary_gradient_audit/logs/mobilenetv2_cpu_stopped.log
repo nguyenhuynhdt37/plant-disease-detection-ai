@@ -1,0 +1,27 @@
+mobilenetv2_zeros_seed11 epoch 1: train=3.5054 val=2.5272 f1=0.4142 (12.7s)
+mobilenetv2_zeros_seed11 epoch 2: train=1.8766 val=1.8101 f1=0.5775 (10.5s)
+mobilenetv2_zeros_seed11 epoch 3: train=3.0288 val=2.5917 f1=0.3923 (76.5s)
+mobilenetv2_zeros_seed11 epoch 4: train=2.6312 val=2.5963 f1=0.3843 (63.2s)
+mobilenetv2_zeros_seed11 epoch 5: train=2.2712 val=2.4001 f1=0.4742 (58.5s)
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/huynh/codes/plant-disease-detection-ai/src/research/bgc/experiment_runner.py", line 398, in <module>
+    main()
+  File "/Users/huynh/codes/plant-disease-detection-ai/src/research/bgc/experiment_runner.py", line 388, in main
+    run_if_needed(output / f"raw/{name}_zeros_seed{seed}", train, config, name, seed, "zeros",
+  File "/Users/huynh/codes/plant-disease-detection-ai/src/research/bgc/experiment_runner.py", line 343, in run_if_needed
+    function(*args, destination)
+  File "/Users/huynh/codes/plant-disease-detection-ai/src/research/bgc/experiment_runner.py", line 199, in train
+    loss = training_step(model, x, y, optimizer, criterion)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/huynh/codes/plant-disease-detection-ai/src/research/bgc/experiment_runner.py", line 164, in training_step
+    loss.backward()
+  File "/private/tmp/r01-venv/lib/python3.11/site-packages/torch/_tensor.py", line 623, in backward
+    torch.autograd.backward(
+  File "/private/tmp/r01-venv/lib/python3.11/site-packages/torch/autograd/__init__.py", line 395, in backward
+    _engine_run_backward(
+  File "/private/tmp/r01-venv/lib/python3.11/site-packages/torch/autograd/graph.py", line 1113, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt

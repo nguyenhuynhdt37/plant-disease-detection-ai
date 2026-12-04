@@ -1,0 +1,17 @@
+{
+  "model": "simplecnn",
+  "cohort": "confirmation",
+  "seed": 43,
+  "epoch": 4,
+  "sha256": "c95806e50968896dfd65d855d08ebf9480b1455f0b8bcf092c099b07facf1f78",
+  "optimizer": "Adam",
+  "lr": 0.001,
+  "train_ce": [
+    3.53718350226419,
+    3.300135428445381,
+    3.0249759188869545,
+    2.742834442540219
+  ],
+  "train_images": 912,
+  "device": "mps"
+}

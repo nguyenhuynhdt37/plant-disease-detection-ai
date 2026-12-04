@@ -1,0 +1,59 @@
+{
+  "device": "mps",
+  "cpu_threads": 3,
+  "data_dir": "data/PlantVillage-Dataset",
+  "split": "results/12_boundary_gradient_audit/configs/split.csv.gz",
+  "prior_subset": "results/13_boundary_gradient_mechanism/configs/subset.csv",
+  "r02_checkpoints": "results/13_boundary_gradient_mechanism/raw/checkpoints",
+  "imagenet_weights": "/private/tmp/r01-mobilenet_v2-7ebf99e0.pth",
+  "imagenet_sha256": "7ebf99e03e254b273379b23edca7ec0da9f48273b23a332b93c1c99d49e86e8f",
+  "split_seed": 3103,
+  "dev_seeds": [
+    11,
+    23,
+    37,
+    53,
+    71
+  ],
+  "confirmation_seeds": [
+    13,
+    29,
+    43,
+    61,
+    79
+  ],
+  "dev_train_cap": 16,
+  "confirmation_train_cap": 24,
+  "probe_cap": 8,
+  "image_size": 96,
+  "train_batch_size": 32,
+  "batch_size": 16,
+  "probe_size": 32,
+  "checkpoint_epochs": [
+    0,
+    2,
+    6
+  ],
+  "simplecnn_epochs": 4,
+  "adam_lr": 0.0001,
+  "sgd_lr": 0.01,
+  "momentum": 0.9,
+  "adamw_decay": 0.01,
+  "activation_epsilon": 0.001,
+  "cosine_cutoff": -1e-06,
+  "gradient_epsilon": 1e-12,
+  "reconstruction_atol": 5e-07,
+  "reconstruction_rtol": 0.0005,
+  "actual_step_rtol": 0.002,
+  "arm_alpha": 0.5,
+  "practical_gain": 0.002,
+  "random_gain": 0.001,
+  "predict_auc": 0.65,
+  "predict_mae_reduction": 0.1,
+  "horizon_steps": [
+    1,
+    5,
+    20,
+    100
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "gate2": {
+    "passes": true,
+    "n": 5,
+    "mean": 0.7166666666666666,
+    "sd": 0.06022078719077447,
+    "ci95_low": 0.6418926832683916,
+    "ci95_high": 0.7914406500649416,
+    "d_z": 11.90065258357261,
+    "positive_seeds": 5,
+    "negative_seeds": 0
+  },
+  "gate3": {
+    "status": "present",
+    "n": 5,
+    "mean": 0.9555555555555555,
+    "sd": 0.03726779962499651,
+    "ci95_low": 0.9092814704689256,
+    "ci95_high": 1.0,
+    "d_z": 25.640246141997576,
+    "positive_seeds": 5,
+    "negative_seeds": 0
+  },
+  "gate4": {
+    "passes": true,
+    "contrasts": [
+      "initialization_finetuned_live_minus_detached",
+      "initialization_imagenet_live_minus_detached",
+      "resolution_96_live_minus_detached",
+      "resolution_128_live_minus_detached",
+      "resolution_224_live_minus_detached"
+    ]
+  },
+  "gate5": {
+    "passes_raw": false,
+    "passes_differenced": false,
+    "passes_consistent": false,
+    "near_convergence_runs": 5
+  }
+}

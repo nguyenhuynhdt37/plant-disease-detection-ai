@@ -1,0 +1,14 @@
+{
+  "run": "long_batch_seed11",
+  "seed": 11,
+  "device": "mps",
+  "epochs": 36,
+  "normalization": "batch",
+  "followup": true,
+  "near_convergence": false,
+  "last_relative_changes": [
+    0.02013322088801004,
+    0.0018501743074752694
+  ],
+  "checkpoint_sha256": null
+}

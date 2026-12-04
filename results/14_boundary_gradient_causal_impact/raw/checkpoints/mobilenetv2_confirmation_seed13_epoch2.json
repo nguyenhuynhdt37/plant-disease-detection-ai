@@ -1,0 +1,15 @@
+{
+  "model": "mobilenetv2",
+  "cohort": "confirmation",
+  "seed": 13,
+  "epoch": 2,
+  "sha256": "8b9efc374aad784768085de298b7c7cc0ec1a75c73941a961180fa3c428fd812",
+  "optimizer": "Adam",
+  "lr": 0.0001,
+  "train_ce": [
+    3.5550450358474466,
+    3.096854887510601
+  ],
+  "train_images": 912,
+  "device": "mps"
+}

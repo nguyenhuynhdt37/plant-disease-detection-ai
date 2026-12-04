@@ -1,0 +1,8 @@
+{
+  "model": "simplecnn",
+  "seed": 42,
+  "padding": "zeros",
+  "experiment": "historical_checkpoint",
+  "image_size": 128,
+  "checkpoint_sha256": "173cac0ef5700b092c9eff2f4aa5ce29c603fd931a101c057fcb55d777a2ec80"
+}

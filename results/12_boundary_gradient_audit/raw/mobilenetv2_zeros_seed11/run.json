@@ -1,0 +1,11 @@
+{
+  "model": "mobilenetv2",
+  "seed": 11,
+  "padding": "zeros",
+  "experiment": "training",
+  "converged_by_rule": false,
+  "train_images": 304,
+  "val_images": 152,
+  "image_size": 96,
+  "device": "mps"
+}

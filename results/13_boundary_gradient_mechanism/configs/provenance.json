@@ -1,0 +1,30 @@
+{
+  "python": "3.11.17 (main, Oct 19 2026, 16:20:16) [Clang 14.0.3 (clang-1403.0.22.14.1)]",
+  "platform": "macOS-15.8.1-arm64-arm-64bit",
+  "torch": "2.15.0",
+  "torchvision": "0.29.2",
+  "numpy": "2.4.6",
+  "pandas": "3.1.2",
+  "hardware": "Apple M1 Pro, 32 GB",
+  "device": "mps",
+  "dtype": "float32",
+  "deterministic_algorithms": true,
+  "cpu_threads": 3,
+  "protocol_sha256": "a8c314d7887c41d9d747987aa3ccf649ea27df7ada24b98c374290eab47f83ea",
+  "split_sha256": "e157b3d6e9977725fc698f2ea510cdd5951fe1fdb435593fa785192f28aa8123",
+  "train_images": 304,
+  "validation_images": 152,
+  "test_images_read": 0,
+  "observer_sha256": {
+    "spatial_mask.py": "83645ab16d532df70e3af6fd5f90e729f399a8219b089b6b6213281c0ee3755d",
+    "gradient_decomposition.py": "d6e65b386731c6b2636731d777d97d3cbb3f0c488f2c7a74617f93d0d3f02c70",
+    "gradient_metrics.py": "5796f6a1e754c42947c9e294e2f9593b6a6a9b2b1915da7cca8091d4f42cd5b5",
+    "gradient_observer.py": "cf37f54e5fbf4ae0af605d01e7f607d57f75a48564cc57d72f4bbe42b14bb858"
+  },
+  "method_sha256": {
+    "controls.py": "5d8e26a797cf4798ba72089a67748f454056681fa5cc2354c0d376842f64e209",
+    "measurement.py": "5c5546bf94f8d38cf154caf42d0429b1b846a2cc7392eaf3ab893dd3b54b1985",
+    "projection.py": "55e80c4b1720f71cda777fc3f64b690919d1aaa7cdd7d368cc70ab1984bb6a43",
+    "runner.py": "f2f51c4657e9da0c9208b228acfedad8bb28741b993d047c37957d7645376cb3"
+  }
+}

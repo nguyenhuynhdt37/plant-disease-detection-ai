@@ -1,0 +1,10 @@
+{
+  "simplecnn": {
+    "bitwise_equal_observer_on_off": true,
+    "steps": 2,
+    "seed": 11,
+    "max_reconstruction_abs": 9.464331214803757e-07,
+    "max_reconstruction_rel": 3.559245701828253e-06,
+    "code_sha256": "3d4607f53b3e4f9f1469b31796fa8db1f295cac0672c300330659e06ada72a96"
+  }
+}

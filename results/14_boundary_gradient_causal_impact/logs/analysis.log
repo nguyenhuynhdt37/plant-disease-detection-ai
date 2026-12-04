@@ -1,0 +1,91 @@
+{
+  "gate2": {
+    "beneficial": false,
+    "harmful": false,
+    "complete": true,
+    "native": {
+      "n": 5,
+      "mean": -1.6159481472439242e-07,
+      "sd": 4.999140134970226e-06,
+      "ci95_low": -6.368847142292428e-06,
+      "ci95_high": 6.0456575128436436e-06,
+      "d_z": -0.032324521890073975,
+      "positive_seeds": 2,
+      "negative_seeds": 3
+    },
+    "matched_random": {
+      "n": 5,
+      "mean": 2.368291219075521e-06,
+      "sd": 9.860789868846096e-06,
+      "ci95_low": -9.875496554923095e-06,
+      "ci95_high": 1.4612078993074135e-05,
+      "d_z": 0.24017256736783674,
+      "positive_seeds": 3,
+      "negative_seeds": 2
+    }
+  },
+  "gate3": {
+    "passes": false,
+    "same_sign_seeds": 3,
+    "same_sign_checkpoints": 1,
+    "development_mean": -5.772378709581164e-06,
+    "confirmation_checkpoint_means": {
+      "0": -4.514058430989583e-06,
+      "2": 3.4014383951822914e-06,
+      "6": 6.278355916341143e-07
+    }
+  },
+  "gate4": {
+    "passes": false,
+    "auc": {
+      "n": 5,
+      "mean": 0.4800000000000001,
+      "sd": 0.26598872156540776,
+      "ci95_low": 0.1497313805039881,
+      "ci95_high": 0.810268619496012,
+      "d_z": 1.8045877929525898,
+      "positive_seeds": 5,
+      "negative_seeds": 0
+    },
+    "spearman": {
+      "n": 5,
+      "mean": 0.023542977858676706,
+      "sd": 0.44915286859180575,
+      "ci95_low": -0.5341539687617147,
+      "ci95_high": 0.581239924479068,
+      "d_z": 0.052416403200293886,
+      "positive_seeds": 2,
+      "negative_seeds": 2
+    },
+    "mae": 1.3300671469603479e-05,
+    "baseline_mae": 1.0898378160264756e-05,
+    "mae_reduction": -0.2204266794574472
+  },
+  "gate6": {
+    "passes": false,
+    "positive_batch_or_resolution": 3,
+    "means": {
+      "batch32": 1.978874206542969e-06,
+      "batch64": 2.384185791015625e-08,
+      "batch8": 8.845329284667969e-06,
+      "random_init": 0.0,
+      "resolution128": -6.008148193359375e-06,
+      "resolution224": -2.288818359375e-06,
+      "simplecnn": -4.863739013671875e-05
+    }
+  },
+  "gate5": {
+    "eligible": false,
+    "status": "not_triggered"
+  },
+  "exp04": {
+    "arm": null,
+    "reason": "Neither primary Gate 2 nor the registered development expansion threshold was reached."
+  },
+  "gate1": {
+    "unit_tests_passed": true,
+    "max_relative_norm_error": 0.0001335238672546726,
+    "max_relative_radial_error": 0.00046673355218581757,
+    "max_reconstruction_rel": 9.385280099008774e-07
+  }
+}

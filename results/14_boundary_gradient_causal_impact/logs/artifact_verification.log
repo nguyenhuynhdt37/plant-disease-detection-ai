@@ -1,0 +1,12 @@
+{
+  "snapshot_forwards": 120,
+  "same_forward_groups": 30,
+  "one_step_roots": 80,
+  "arm_outcomes": 1230,
+  "feature_rows": 140,
+  "optimizer_checkpoints": 35,
+  "figures": 6,
+  "max_relative_norm_error": 0.0001335238672546726,
+  "max_relative_radial_error": 0.00046673355218581757,
+  "max_relative_matched_random_chord_error": 6.495028395242962e-05
+}

@@ -1,0 +1,15 @@
+{
+  "metadata_source_sha256": "e157b3d6e9977725fc698f2ea510cdd5951fe1fdb435593fa785192f28aa8123",
+  "images": {
+    "confirmation_probe": 304,
+    "confirmation_update": 912,
+    "development_probe": 304,
+    "development_update": 608
+  },
+  "known_group_overlap": 0,
+  "content_sha_overlap": 0,
+  "prior_used_groups_excluded": 440,
+  "archived_test_groups_excluded": 2059,
+  "test_images_opened": 0,
+  "unmapped_leaf_images_selected": 625
+}

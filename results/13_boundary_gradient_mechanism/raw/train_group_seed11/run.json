@@ -1,0 +1,14 @@
+{
+  "run": "train_group_seed11",
+  "seed": 11,
+  "device": "mps",
+  "epochs": 12,
+  "normalization": "group",
+  "followup": false,
+  "near_convergence": true,
+  "last_relative_changes": [
+    1.0089264883130972e-05,
+    4.0460947393727436e-05
+  ],
+  "checkpoint_sha256": null
+}

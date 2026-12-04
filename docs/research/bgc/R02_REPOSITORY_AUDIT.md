@@ -1,0 +1,14 @@
+# R02 — Khảo sát repository trước thực nghiệm
+
+Khảo sát ngày 04/12/2026 trên nhánh `phase05-enrichment`, HEAD `b524c13`, với R01 nằm trong worktree. R02 dùng notebook số 13 và thư mục kết quả riêng `results/13_boundary_gradient_mechanism`.
+
+| Thành phần R01 đã đối chiếu | Bằng chứng và hệ quả cho R02 |
+|---|---|
+| Observer và phân rã | `spatial_mask` đếm tap bằng tọa độ kernel, stride, dilation và padding. `gradient_observer` hook tensor đầu ra, dùng `conv2d_weight` tách gradient chỉ theo vị trí output. Phân rã không thay forward hoặc gradient Autograd dùng cho Adam. `gradient_metrics` lấy số liệu float64 và ghi thiếu khi cosine không xác định. |
+| Notebook, runner, giao thức và kết quả | Notebook đọc CSV/NPZ đã lưu. R01 có 29 kiểm thử khi bàn giao, 5 seed mỗi mô hình, và 15 biểu đồ. Tỷ lệ xung đột SimpleCNN 16,67%, MobileNetV2 99,58%. Sự kiện xung đột và góc ≥10° ở MobileNetV2 là 99,52%. Có lịch bổ sung 36 epoch cho seed 11. |
+| BatchNorm và scale | Chẩn đoán R01 ở cùng một batch và cùng trọng số có 18/18 tầng cosine âm khi BN dùng thống kê batch, 2/18 khi dùng running statistics. Projection của gradient tổng lên W cũng nhỏ hơn khi dùng batch stats. Train/eval đồng thời đổi activation, CE và cách lấy đạo hàm, nên chưa phân lập được đường đạo hàm qua moment. Phép chiếu toàn tầng R01 có thể che triệt tiêu khác kênh. |
+| Tài nguyên | Apple M1 Pro 32 GB, Python 3.11.17, torch 2.15.0, torchvision 0.29.2. Có trọng số ImageNet V2 chính thức và checkpoint SimpleCNN Phase 05. Không có checkpoint MobileNetV2 R01 trên đĩa. R02 huấn luyện và lưu checkpoint mới để probe. Dùng cùng MPS cho hai kiến trúc và mọi cặp kết quả chính. |
+| Chia dữ liệu | 54.305 ảnh color và 38 lớp. R01 tách theo connected component gồm ID lá, tên chuẩn hóa, SHA-256 và dHash đã kiểm kê. Tập 43.440/5.432/5.433 ảnh train/val/test. R02 kiểm tra lại giao nhóm và SHA-256, sử dụng manifest nguồn ở chế độ đọc. 13.815 ảnh thiếu ánh xạ ID lá, ảnh gần trùng chưa biết vẫn có thể tồn tại. |
+| Yếu tố gây nhiễu | R01 so sánh một backbone ImageNet depthwise trên MPS với CNN train từ đầu trên CPU. Độ sâu, initialization, kích cỡ lưới, kernel và BatchNorm cũng thay đổi cùng mô hình. R01 so sánh padding có một seed trên SimpleCNN. R01 đã đối chiếu CPU/MPS trên một snapshot ghép cặp. R02 giữ cùng backend cho mọi đối chứng thực nghiệm chính. |
+
+R02 dùng tập con train/validation cố định của R01. Probe dùng hai batch validation mỗi seed, có thiết kế ghép cặp theo ảnh và thứ tự, rồi giữ cùng batch qua initialization, checkpoint, padding và resolution tương ứng. Split test chỉ tham gia phép kiểm tra metadata. Không có phép đánh giá test để chọn đối chứng. Không thêm module vào hai kiến trúc gốc ngoài việc thay normalization ở các arm được định trước. [Báo cáo R01](R01_FINAL_REPORT.md) · [Audit R01](R01_REPOSITORY_AUDIT.md)

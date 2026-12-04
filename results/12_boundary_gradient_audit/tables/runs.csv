@@ -1,0 +1,14 @@
+run,model,seed,padding,experiment,converged_by_rule,train_images,val_images,image_size,device,checkpoint_sha256
+mobilenetv2_zeros_seed11,mobilenetv2,11,zeros,training,False,304.0,152.0,96,mps,
+mobilenetv2_zeros_seed23,mobilenetv2,23,zeros,training,False,304.0,152.0,96,mps,
+mobilenetv2_zeros_seed37,mobilenetv2,37,zeros,training,False,304.0,152.0,96,mps,
+mobilenetv2_zeros_seed53,mobilenetv2,53,zeros,training,False,304.0,152.0,96,mps,
+mobilenetv2_zeros_seed71,mobilenetv2,71,zeros,training,False,304.0,152.0,96,mps,
+simplecnn_historical_checkpoint,simplecnn,42,zeros,historical_checkpoint,,,,128,cpu,173cac0ef5700b092c9eff2f4aa5ce29c603fd931a101c057fcb55d777a2ec80
+simplecnn_reflect_seed11,simplecnn,11,reflect,training,False,304.0,152.0,96,cpu,
+simplecnn_replicate_seed11,simplecnn,11,replicate,training,False,304.0,152.0,96,cpu,
+simplecnn_zeros_seed11,simplecnn,11,zeros,training,False,304.0,152.0,96,cpu,
+simplecnn_zeros_seed23,simplecnn,23,zeros,training,False,304.0,152.0,96,cpu,
+simplecnn_zeros_seed37,simplecnn,37,zeros,training,False,304.0,152.0,96,cpu,
+simplecnn_zeros_seed53,simplecnn,53,zeros,training,False,304.0,152.0,96,cpu,
+simplecnn_zeros_seed71,simplecnn,71,zeros,training,False,304.0,152.0,96,cpu,

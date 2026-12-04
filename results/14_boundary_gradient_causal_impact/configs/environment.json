@@ -1,0 +1,26 @@
+{
+  "protocol_sha256": "ef8d67bf45190fba0f64306f32829216006068dcd03f9688f1c7aa5094ca2c1c",
+  "python": "3.11.17 (main, Oct 19 2026, 16:20:16) [Clang 14.0.3 (clang-1403.0.22.14.1)]",
+  "device": "mps",
+  "hardware": "Apple M1 Pro, 32 GB",
+  "platform": "macOS-15.8.1-arm64-arm-64bit",
+  "dtype": "float32",
+  "deterministic_algorithms": true,
+  "versions": {
+    "torch": "2.15.0",
+    "torchvision": "0.29.2",
+    "numpy": "2.4.6",
+    "pandas": "3.1.2",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.9.1",
+    "pytest": "9.2.0",
+    "matplotlib": "3.11.2"
+  },
+  "cohort_manifest_sha256": "c6e16876142862fc2e49235fd02589d4a4cce969ef8fcbddb7fdcf1c47cd409f",
+  "observer_sha256": {
+    "gradient_observer.py": "cf37f54e5fbf4ae0af605d01e7f607d57f75a48564cc57d72f4bbe42b14bb858",
+    "gradient_decomposition.py": "d6e65b386731c6b2636731d777d97d3cbb3f0c488f2c7a74617f93d0d3f02c70",
+    "spatial_mask.py": "83645ab16d532df70e3af6fd5f90e729f399a8219b089b6b6213281c0ee3755d",
+    "gradient_metrics.py": "5796f6a1e754c42947c9e294e2f9593b6a6a9b2b1915da7cca8091d4f42cd5b5"
+  }
+}

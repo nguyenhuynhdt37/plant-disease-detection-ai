@@ -1,0 +1,17 @@
+{
+  "paired_forward_groups": 150,
+  "snapshot_forwards": 420,
+  "training_runs": 11,
+  "figures": 9,
+  "components": {
+    "full": 20172,
+    "radial": 7388,
+    "tangent": 7388,
+    "radial_layer_axis": 7388,
+    "tangent_layer_axis": 7388
+  },
+  "recon_max_abs": 0.0001727164102537631,
+  "recon_max_rel": 1.3166173116612765e-05,
+  "undefined_full": 12784,
+  "kernel_records": 440880
+}

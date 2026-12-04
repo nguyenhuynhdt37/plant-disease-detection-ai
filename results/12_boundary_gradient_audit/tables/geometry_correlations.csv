@@ -1,0 +1,7 @@
+model,variable,layers,spearman_rho
+mobilenetv2,boundary_position_ratio,18,0.06655583256397217
+mobilenetv2,padding_element_ratio,18,0.06655583256397217
+mobilenetv2,output_positions,18,-0.06481399584914078
+simplecnn,boundary_position_ratio,4,-1.0
+simplecnn,padding_element_ratio,4,-1.0
+simplecnn,output_positions,4,1.0

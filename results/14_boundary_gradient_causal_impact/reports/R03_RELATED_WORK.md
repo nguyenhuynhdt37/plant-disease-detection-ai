@@ -1,0 +1,13 @@
+# R03 — Đối chiếu công trình liên quan
+
+Các DOI arXiv dưới đây định danh preprint. Nội dung được đối chiếu với công thức của bài và cơ sở R01/R02.
+
+| Công trình | Phần trùng và phần R03 đo thêm |
+|---|---|
+| Yu et al., *Gradient Surgery for Multi-Task Learning* (NeurIPS 2020) | PCGrad đặt gᵢ ← gᵢ − (gᵢ·gⱼ/‖gⱼ‖²)gⱼ khi hai task xung đột. Hai arm một chiều R03 dùng cùng phép chiếu, với hai thành phần của một loss, chỉ trong tangent từng kernel. Arm đối xứng dùng nửa tổng hai hiệu chỉnh. Phép chiếu này là toán học đã có. [NeurIPS](https://proceedings.neurips.cc/paper/2020/hash/3fe78a8acf5fda99de95303940a2420c-Abstract.html) · [DOI 10.48550/arXiv.2001.06782](https://doi.org/10.48550/arXiv.2001.06782) |
+| Liu et al., *Conflict-Averse Gradient Descent for Multi-task Learning* (NeurIPS 2021) | CAGrad chọn d trong miền ‖d−g₀‖≤c‖g₀‖ để tối đa hóa cải thiện task tệ nhất theo tích vô hướng. R03 khớp chuẩn delta sau optimizer và so probe loss; đối chứng random khớp góc không tối ưu một objective nhiều task. [arXiv](https://arxiv.org/abs/2110.14048) · [DOI 10.48550/arXiv.2110.14048](https://doi.org/10.48550/arXiv.2110.14048) |
+| Ioffe & Szegedy (ICML 2015), Arora, Li & Lyu (ICLR 2019) | Đạo hàm BN qua mean/variance và bất biến scale dẫn đến trực giao với trọng số. R03 kiểm tra đường cục bộ và downstream dưới cùng forward, rồi giữ projection radial native ở bước đối chứng. [DOI BN 10.48550/arXiv.1502.03167](https://doi.org/10.48550/arXiv.1502.03167) · [DOI scale invariance 10.48550/arXiv.1812.03981](https://doi.org/10.48550/arXiv.1812.03981) |
+| Kingma & Ba (ICLR 2015), Loshchilov & Hutter (ICLR 2019) | Adam dùng hai moment hiệu chỉnh bias và tái chuẩn theo tọa độ. AdamW tách decay ra khỏi loss gradient. Công thức khiến hướng raw và bước thực khác nhau, ngay cả khi cùng cỡ LR. [DOI Adam 10.48550/arXiv.1412.6980](https://doi.org/10.48550/arXiv.1412.6980) · [DOI AdamW 10.48550/arXiv.1711.05101](https://doi.org/10.48550/arXiv.1711.05101) |
+| Kayhan & van Gemert (CVPR 2020), Selvaraju et al. (ICCV 2017) | Kayhan đo tín hiệu vị trí do biên; Grad-CAM gộp đạo hàm không gian của feature map cho giải thích. Phân rã R01/R03 dùng trọng số convolution, giữ riêng vị trí output theo receptive field để khôi phục cùng gradient trọng số. [DOI padding 10.1109/CVPR42600.2020.01428](https://doi.org/10.1109/CVPR42600.2020.01428) · [DOI Grad-CAM 10.1109/ICCV.2017.74](https://doi.org/10.1109/ICCV.2017.74) |
+
+Điểm được kiểm định là tác động phản thực của đổi hướng tangent theo vùng trong các root đã đo, khi giữ nguyên radial, chuẩn bước và optimizer state ở điểm phân nhánh. R03 dùng phép chiếu đã biết, nên kết quả không thiết lập tính mới của BGC như một thuật toán tối ưu hóa. [Tài liệu R02](../../../docs/research/bgc/R02_RELATED_WORK.md)
